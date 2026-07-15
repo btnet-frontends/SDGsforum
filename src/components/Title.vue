@@ -12,7 +12,7 @@
 
 <template>
     <div :class="['title_area w-full text-left',infoData.tag==='intro' ? 'pb-3 sm:pb-[15px]' : 'pb-0 sm:pb-[0px]']">
-        <div :class="['title_box w-fit py-5 px-5', (infoData.cmsType==='agenda' || infoData.cmsType==='signUp') ? 'white-title' : '']">
+        <div :class="['title_box w-fit', (infoData.cmsType==='agenda' || infoData.cmsType==='signUp') ? 'white-title' : '']">
             <component :is="headingTag" class="title" v-html="infoData.title"></component>
         </div>
     </div>

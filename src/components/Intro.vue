@@ -63,7 +63,6 @@
     */
 
     .intro_text__body{
-        width: min(100%, 980px);
         margin: 0;
         color: #4a4a4a;
         font-size: clamp(1.125rem, 1.55vw, 1.5rem);
