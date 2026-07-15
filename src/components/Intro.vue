@@ -38,6 +38,21 @@
         margin: 0 auto;
     }
 
+    .intro_text::before {
+        content: 'About';
+        position: absolute;
+        left: -150px;
+        top: 0;
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+        color: #b3d9ff;
+        font-size: 120px;
+        font-weight: normal;
+        letter-spacing: 0.15em;
+        line-height: 1;
+        white-space: nowrap;
+    }
+
     /*
     .intro_text__headline{
         position: relative;
