@@ -29,7 +29,6 @@ const getDetails = (item) => {
                     <div class="traffic_heading">
                         <h3 class="traffic_title">
                             {{ trafficVenue.title }}
-                            <img class="traffic_title_bg" src="../assets/image/title-text.png" alt="標題圖片">    
                         </h3>
                     </div>
 
@@ -100,31 +99,24 @@ const getDetails = (item) => {
 .traffic_heading {
     display: flex;
     align-items: baseline;
+    justify-content: flex-start;
     gap: 10px;
     flex-wrap: wrap;
 }
 
 .traffic_title {
     position: relative;
-    display: block;
+    display: inline-block;
     margin: 0;
-    color: #000;
-    font-size: 58px;
+    color: #0c3e76;
+    text-align: left;
+    font-size: 48px;
     line-height: 1.14;
     letter-spacing: 0.08em;
     font-weight: 700;
-}
-
-.traffic_title_bg{
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    background: url('../assets/image/title-text.png') center center no-repeat;
-    background-size: contain;
-    width: fit-content;
-    transform: scale(1.2);
-    z-index: -1;
+    border-left: 5px solid #0c3e76;
+    border-right: 5px solid #0c3e76;
+    padding: 0 0.5em;
 }
 
 .traffic_subtitle {

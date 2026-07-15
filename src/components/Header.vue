@@ -13,7 +13,10 @@
     // 定義一個狀態來控制選單的開啟或關閉
     const isMenuOpen = ref(false)
     const activeTagUrl = ref('')
-    const menuItems = computed(() => props.menu ?? [])
+    const menuItems = computed(() => {
+        const menu = props.menu ?? []
+        return menu.filter((item) => item.tagUrl !== '#traffic' && item.tagName !== '交通資訊')
+    })
 
     // 切換選單的開啟狀態
     const toggleMenu = () => {

@@ -31,6 +31,7 @@ const speakerInfo = getContentByType('speaker', 2)
 const signUpInfo = getContentByType('signUp', 3)
 const trafficInfo = getContentByType('traffic', 4)
 const eventInfo = getContentByType('event', 5)
+const showTrafficSection = false
 
 </script>
 
@@ -43,34 +44,27 @@ const eventInfo = getContentByType('event', 5)
     <section id="intro" class="relative w-full z-10" aria-label="活動前言">
       <Intro :infoData="introInfo" />
     </section>
-    <section>
-      <img src="./assets/image/waves-green.png" alt="綠色波浪裝飾" class="w-full">
+
+    <section id="speaker" class="relative w-full z-10" aria-label="講者陣容">
+      <Speaker :speakers="speakers.data" :infoData="speakerInfo"/>
+
     </section>
     <section id="agenda" class="relative w-full z-20 overflow-hidden" aria-label="活動資訊">
       <Agenda :infoData="agendaInfo" />
-      <div class="dot_bg"></div>
-    </section>
-    <section id="speaker" class="relative w-full z-10" aria-label="講者陣容">
-      <Speaker :speakers="speakers.data" :infoData="speakerInfo"/>
-      <div class="dot_bg"></div>
+
     </section>
     <section id="signUp" class="relative w-full z-20 overflow-hidden" aria-label="立即報名">
       <SignUp :infoData="signUpInfo" />
-      <div class="dot_bg"></div>
+
     </section>
     <Faq v-if="siteConfig.showVisibleFaqSection" :faqs="seo.faqs" />
-    <section id="traffic" class="relative w-full z-40 overflow-hidden" aria-label="交通資訊">
+    <section v-if="showTrafficSection" id="traffic" class="relative w-full z-40 overflow-hidden" aria-label="交通資訊">
       <Traffic :infoData="trafficInfo" />
-      <div class="dot_bg traffic"></div>
+
     </section>
-    <section>
-      <img src="./assets/image/waves-b.png" alt="藍色波浪裝飾" class="w-full">
-    </section>
+
     <section id="event" class="relative w-full z-40 overflow-hidden" aria-label="歷屆回顧與合作單位">
       <Event :infoData="eventInfo" />
-    </section>
-    <section>
-      <img src="./assets/image/waves-gray.png" alt="灰色波浪裝飾" class="w-full">
     </section>
   </main>
   <Footer :footerInfo="infoData.footer" />
@@ -94,38 +88,36 @@ const eventInfo = getContentByType('event', 5)
   filter: drop-shadow(0 0 2em #42b883aa);
 }
 
-#intro{
-    padding: 90px 55px;
+main#main-content {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f5f8ff 0%, #eef5ff 40%, #ffffff 100%);
 }
 
+
+#intro{
+  padding: 90px 55px;
+  background: url('./assets/image/bg3.jpg') center center no-repeat;
+  background-size: cover;
+  box-shadow: 0 24px 80px rgba(8, 35, 75, 0.08);
+}
 
 #speaker{
-   background-color: #f1f1f1;
+  background: url('./assets/image/bg4.jpg') center center no-repeat;
+  background-size: cover;
+  box-shadow: 0 24px 80px rgba(8, 35, 75, 0.08);
 }
 
-.dot_bg{
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: url('./assets/image/dots-w.png') center center no-repeat;
-  background-size: cover;
-  z-index: -1;
-}
-.dot_bg.traffic{
-  top: none;
-  bottom: 0;
-  height: 150%;
-  transform: rotate(180deg);
-}
 
 #agenda{
-  background: linear-gradient(to top, #00b79c 0%, #65e0bf 100%);
+  background: url('./assets/image/bg2.jpg') center center no-repeat;
+  background-size: cover;
+  box-shadow: 0 24px 80px rgba(8, 35, 75, 0.08);
 }
 
 #signUp{
-  background: linear-gradient(to top, #2894e5 0%, #3bbcf4 100%);
+  background: url('./assets/image/bg2.jpg') center center no-repeat;
+  background-size: cover;
+  box-shadow: 0 24px 80px rgba(8, 35, 75, 0.08);
 }
 
 #gift{

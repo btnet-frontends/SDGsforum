@@ -32,7 +32,8 @@
                     ]
                 }
             ]
-        },{
+        },
+        {
             "type": "講師陣容",
             "img": "speaker-2.png",
             "name": "王儷玲",
@@ -109,105 +110,6 @@
                     "detail": [ 
                         "2025年（第43屆) 國家傑出經理獎（人資經理獎）",
                         "Program Certificate Leadership for Senior Executives (Harvard Business School)"
-                    ]
-                }
-            ]
-        },
-        {
-            "type": "講師陣容",
-            "img": "speaker-1.png",
-            "name": "謝志遠",
-            "name_en": "Hsieh Chih-Yuan",
-            "color":"#4baafa",
-            "title": "愛生育生物科技<br>研發暨營運<br>副總經理",
-            "info": [
-                {
-                    "title": "現職",
-                    "detail": [
-                        "愛生育生物科技研發 副總經理",
-                        "愛生育生物科技營運 副總經理"
-                    ]
-                },
-                {
-                    "title": "經歷",
-                    "detail": [
-                        "送子鳥生殖中心醫研部顧問"
-                    ]
-                }
-            ]
-        },
-        {
-            "type": "講師陣容",
-            "img": "speaker-2.png",
-            "name": "林致傑",
-            "name_en": "Lin Chih-Chieh",
-            "color": "#64e2a5",
-            "title": "梅科科技/生生優動<br>策略長",
-            "info": [
-                {
-                    "title": "現職",
-                    "detail": [
-                        "梅科科技 策略長",
-                        "生生優動 策略長"
-                    ]
-                },
-                {
-                    "title": "經歷",
-                    "detail": [
-                        "台北數位企業發展中心百大顧問團 成員",
-                        "工業技術研究院Martech行銷經理人培訓班 講師",
-                        "世新大學資訊傳播學系 兼任講師",
-                        "Super 8 雲發互動科技 產品長、營運副總經理",
-                        "SONY集團子公司產品行銷部 主管"
-                    ]
-                }
-            ]
-        },
-        {
-            "type": "講師陣容",
-            "img": "speaker-1.png",
-            "name": "謝志遠",
-            "name_en": "Hsieh Chih-Yuan",
-            "color":"#4baafa",
-            "title": "愛生育生物科技<br>研發暨營運<br>副總經理",
-            "info": [
-                {
-                    "title": "現職",
-                    "detail": [
-                        "愛生育生物科技研發 副總經理",
-                        "愛生育生物科技營運 副總經理"
-                    ]
-                },
-                {
-                    "title": "經歷",
-                    "detail": [
-                        "送子鳥生殖中心醫研部顧問"
-                    ]
-                }
-            ]
-        }, {
-            "type": "講師陣容",
-            "img": "speaker-2.png",
-            "name": "林致傑",
-            "name_en": "Lin Chih-Chieh",
-            "color": "#64e2a5",
-            "title": "梅科科技/生生優動<br>策略長",
-            "info": [
-                {
-                    "title": "現職",
-                    "detail": [
-                        "梅科科技 策略長",
-                        "生生優動 策略長"
-                    ]
-                },
-                {
-                    "title": "經歷",
-                    "detail": [
-                        "台北數位企業發展中心百大顧問團 成員",
-                        "工業技術研究院Martech行銷經理人培訓班 講師",
-                        "世新大學資訊傳播學系 兼任講師",
-                        "Super 8 雲發互動科技 產品長、營運副總經理",
-                        "SONY集團子公司產品行銷部 主管"
                     ]
                 }
             ]

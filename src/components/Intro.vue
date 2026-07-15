@@ -16,7 +16,6 @@
         <div class="intro_box max-w-[1200px] z-20 mx-auto">
             <Title :infoData="infoData" />
             <div class="intro_text">
-                <p class="intro_text__headline" v-html="infoData.text[0]"></p>
                 <p class="intro_text__body" v-html="infoData.text[1]"></p>
             </div>
         </div>
@@ -39,6 +38,7 @@
         margin: 0 auto;
     }
 
+    /*
     .intro_text__headline{
         position: relative;
         width: min(100%, 1080px);
@@ -60,6 +60,7 @@
         transform-origin: center;
         pointer-events: none;
     }
+    */
 
     .intro_text__body{
         width: min(100%, 980px);
@@ -69,6 +70,7 @@
         font-weight: 400;
         line-height: 1.95;
         letter-spacing: 0.05em;
+        text-align: left;
     }
 
     .intro_text__body :deep(br){
@@ -91,23 +93,11 @@
             gap: 1.25rem;
         }
 
-        .intro_text__headline{
-            padding: 0.75rem 1rem;
-            font-size: 1.2rem;
-            line-height: 1.45;
-            letter-spacing: 0.04em;
-        }
-
-        .intro_text__headline::before{
-            transform: skewX(-7deg);
-        }
-
         .intro_text__body{
             font-size: 1rem;
             text-align: left;
             line-height: 1.8;
             letter-spacing: 0.03em;
-            text-align: justify;
         }
     }
 </style>

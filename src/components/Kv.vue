@@ -34,10 +34,10 @@
             2026人資長論壇主題為 AI新世代人才永續新篇章，活動將於 2026 年 4 月 29 日在陽明交通大學國際會議廳舉行。
         </p>
         <div class="kv_box" :style="{ width: setDivResize.width + 'px', height: setDivResize.height + 'px' }" data-aos="fade-up" data-aos-delay="0" data-aos-duration="1000">
-            <img class="bigtext" :style="{ display: windowWidth >= 1024 ? 'block' : 'none'}" src="../assets/image/bigtext.png" alt="2026永續城市交流論壇主視覺標題">
-            <img class="phonetext" :style="{ display: windowWidth < 1024 ? 'block' : 'none'}" src="../assets/image/phonetext.png" alt="2026永續城市交流論壇主視覺標題">
+            <img class="bigtext" :style="{ display: windowWidth >= 1024 ? 'block' : 'none'}" src="../assets/image/big-text.png" alt="2026永續城市交流論壇主視覺標題">
+            <img class="phonetext" :style="{ display: windowWidth < 1024 ? 'block' : 'none'}" src="../assets/image/phon-text.png" alt="2026永續城市交流論壇主視覺標題">
         </div>
-        <img src="../assets/image/scroll.png" alt="scroll_down" class="scroll_down">
+         <img src="../assets/image/scroll.png" alt="scroll_down" class="scroll_down"> 
     </div>
 </template>
 
@@ -47,7 +47,7 @@
         display: block;
         width: 100%;
         height: 100vh;
-        background: url('../assets/image/big-main.jpg') center center no-repeat;
+        background: url('../assets/image/kv.jpg') center center no-repeat;
         background-size: cover;
     }
 
@@ -57,14 +57,14 @@
         left: 0;
         right: 0;
         bottom: -1px;
-        height: 96px;
+        height: 16em;
         z-index: 1;
         pointer-events: none;
-        background: linear-gradient(to bottom, rgba(249, 249, 249, 0), rgba(249, 249, 249, 0.74));
-        backdrop-filter: blur(8px);
-        -webkit-backdrop-filter: blur(8px);
-        mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.6) 38%, #000 100%);
-        -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.6) 38%, #000 100%);
+        background: linear-gradient(to bottom, rgba(1, 48, 127, 0) 0%, rgb(1, 47, 127) 98%);
+        mask-image: linear-gradient(to bottom, rgba(1, 48, 127, 0) 0%, rgb(1, 47, 127) 98%);
+        -webkit-mask-image: linear-gradient(to bottom, rgba(1, 48, 127, 0) 0%, rgb(1, 47, 127) 98%);
+
+
     }
 
     .kv_area.pc{
@@ -87,10 +87,9 @@
         position: absolute;
         display: block;
         z-index: 2;
-        width: 75%;
-        left: 0%;
-        top: 10%;
-        margin: 0 auto;
+        width: 80%;
+        left: 10%;
+        top:-5%;
     }
 
     .phonetext{
@@ -107,10 +106,10 @@
         position: absolute;
         display: block;
         z-index: 2;
-        width: 40px;
+        width: 3em;
         left: 0;
         right: 0;
-        bottom: 20px;
+        bottom: 3%;
         margin: auto;
         animation: scrollDownAnim 1.5s ease-in-out infinite;
     }
@@ -143,14 +142,12 @@
 
     @media screen and (max-width:1024px) {
         .kv_area{
-            background: url('../assets/image/phone-main.jpg') center center no-repeat;
+            background: url('../assets/image/bg1-phone.jpg') center center no-repeat;
             background-size: cover;
         }
 
         .kv_area::after{
             height: 72px;
-            backdrop-filter: blur(6px);
-            -webkit-backdrop-filter: blur(6px);
         }
 
         .kv_area.mb{
