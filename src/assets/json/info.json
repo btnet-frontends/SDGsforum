@@ -8,15 +8,15 @@
     },
     {
       "tag": false,
-      "tagName": "論壇資訊",
-      "tagUrl": "#agenda",
-      "tagClassName": "agenda"
-    },
-    {
-      "tag": false,
       "tagName": "講者簡介",
       "tagUrl": "#speaker",
       "tagClassName": "speaker"
+    },
+    {
+      "tag": false,
+      "tagName": "論壇資訊",
+      "tagUrl": "#agenda",
+      "tagClassName": "agenda"
     },
     {
       "tag": false,

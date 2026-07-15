@@ -121,7 +121,7 @@
                 v-for="(item, idx) in menuItems"
                 :key="idx"
                 :href="item.tagUrl"
-                :class="['menu_link', 'text-lg', item.tagClassName,'sm:text-xl','text-center font-bold', { active: activeTagUrl === item.tagUrl }]"
+                :class="['menu_link', 'text-lg', item.tagClassName,'sm:text-xl','text-center', { active: activeTagUrl === item.tagUrl }]"
                 :aria-current="activeTagUrl === item.tagUrl ? 'page' : undefined"
                 @click="handleClick(item.tagUrl, $event)"
             >
@@ -145,10 +145,11 @@
         background-color: #fff;
         box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
         height: 80px;
-        top: 0;
-        width: 100%;
-        left: 0;
+        top: 2%;
+        width: 96%;
+        left: 2%;
         z-index: 99;
+       border-radius: 12px;
     }
 
     /* Logo 樣式 */
@@ -251,9 +252,8 @@
         flex-direction: row;
         top: 0;
         bottom: 0;
-        right: 25px;
+        right: 30px;
         align-items: center;
-        gap: 16px;
         background-color: #fff;
         margin: auto 0;
         height: 100%;
@@ -270,7 +270,7 @@
         align-items: center;
         justify-content: center;
         text-decoration: none;
-        color: #2f2f2f;
+        color: #0c3e76;
         min-width: 112px;
         height: 36px;
         padding: 0 1.15rem;
@@ -278,14 +278,18 @@
         letter-spacing: 0;
         isolation: isolate;
         transition: color 0.2s ease;
+        border-left: 1px solid #0c3e76;
+
+    }
+
+    nav a:last-child {
+        border-right: 1px solid #0c3e76;
     }
 
     nav a::before{
         content:'';
         position: absolute;
         inset: 1px 8px;
-        background-color: #168ee2;
-        transform: skewX(-28deg);
         opacity: 0;
         z-index: -1;
         transition: opacity 0.2s ease;
@@ -293,20 +297,19 @@
 
     nav a:hover,
     nav a.active {
-        color: #168ee2;
+        opacity: 0.7;
     }
 
     nav a.active {
-        color: #fff;
     }
 
     nav a.active::before {
-        opacity: 1;
+
     }
 
     @media screen and (max-width: 1920px) {
         header{
-            height: 60px;
+            height: 70px;
         }
 
         .btnet_logo_box1 {
@@ -327,8 +330,13 @@
 
     @media screen and (max-width: 1350px) {
         header{
-            height: 55px;
+            height: 60px;
+            width:100%;
+            border-radius: 0;
+            top:0;
+            left: 0%;
         }
+
 
         .btnet_logo_box1 {
             width: 204px;
