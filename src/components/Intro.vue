@@ -39,18 +39,16 @@
     }
 
     .intro_text::before {
-        content: 'About';
+        content: '';
         position: absolute;
         left: -150px;
         top: 0;
-        writing-mode: vertical-rl;
-        text-orientation: mixed;
-        color: #b3d9ff;
-        font-size: 120px;
-        font-weight: normal;
-        letter-spacing: 0.15em;
-        line-height: 1;
-        white-space: nowrap;
+        width: 120px;
+        height: 100%;
+        background-image: url('../assets/image/t-1.png');
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center top;
     }
 
     /*
